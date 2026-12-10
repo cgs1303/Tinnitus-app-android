@@ -1,6 +1,0 @@
-<resources>
-    <color name="ic_launcher_bg">#0B1416</color>
-    <style name="Theme.Calma" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/ic_launcher_bg</item>
-    </style>
-</resources>
